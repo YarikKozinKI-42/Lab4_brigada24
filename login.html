@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Увійдіть до акаунта KitchenNotes або створіть новий, щоб зберігати й публікувати рецепти.">
+  <title>Вхід і реєстрація - KitchenNotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-login">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">KitchenNotes</a>
+      <input class="menu-checkbox" type="checkbox" id="nav-toggle" aria-controls="site-menu">
+      <label class="menu-btn" for="nav-toggle">
+        <span class="menu-icon"></span>
+        <span class="hidden-text">Меню</span>
+      </label>
+      <div class="menu" id="site-menu">
+        <nav class="nav" aria-label="Головне меню">
+          <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="recipe-item.html">Рецепт тижня</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-small" href="login.html" aria-current="page" id="account-link">Увійти</a>
+      </div>
+      <button class="theme-btn" type="button" id="theme-toggle" aria-pressed="false" aria-label="Темна тема" title="Змінити тему">
+        <svg class="icon icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <svg class="icon icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container login-page">
+      <section class="login-box box" id="login" aria-labelledby="login-title">
+        <h1 id="login-title">Вхід</h1>
+        <p>Увійдіть, щоб зберігати улюблені рецепти й публікувати власні.</p>
+        <form action="#" method="post" class="form" id="login-form" novalidate>
+          <p class="error-msg" id="login-error" role="alert" hidden></p>
+            <div class="form-group">
+              <label for="login-email">Пошта або логін <span class="star" aria-hidden="true">*</span></label>
+              <input type="text" id="login-email" name="email" autocomplete="username" placeholder="you@example.com" required maxlength="100" aria-describedby="login-email-error">
+              <p class="error-text" id="login-email-error">Вкажіть пошту у форматі name@example.com або логін.</p>
+            </div>
+            <div class="form-group">
+              <label for="login-password">Пароль <span class="star" aria-hidden="true">*</span></label>
+              <input type="password" id="login-password" name="password" autocomplete="current-password" required minlength="8" maxlength="64" aria-describedby="login-password-error">
+              <p class="error-text" id="login-password-error">Пароль має містити щонайменше 8 символів.</p>
+            </div>
+          <div class="checkbox-row">
+              <input type="checkbox" id="remember" name="remember">
+              <label for="remember">Запам'ятати мене</label>
+            </div>
+          <button class="btn" type="submit">Увійти</button>
+        </form>
+        <p class="login-switch">Ще немає акаунта? <a href="#register">Зареєструватися</a></p>
+      </section>
+
+      <section class="login-box box" id="register" aria-labelledby="register-title">
+        <h2 id="register-title">Реєстрація</h2>
+        <p>Акаунт безкоштовний, PRO можна підключити пізніше.</p>
+        <form action="#" method="post" class="form" id="register-form" novalidate>
+          <p class="error-msg" id="register-error" role="alert" hidden></p>
+            <div class="form-group">
+              <label for="reg-name">Ваше ім'я <span class="star" aria-hidden="true">*</span></label>
+              <input type="text" id="reg-name" name="name" autocomplete="name" placeholder="Олена" required minlength="3" maxlength="50" aria-describedby="reg-name-error">
+              <p class="error-text" id="reg-name-error">Вкажіть ім'я: щонайменше 3 символи.</p>
+            </div>
+            <div class="form-group">
+              <label for="reg-email">Електронна пошта <span class="star" aria-hidden="true">*</span></label>
+              <input type="email" id="reg-email" name="email" autocomplete="email" placeholder="you@example.com" required maxlength="100" aria-describedby="reg-email-error">
+              <p class="error-text" id="reg-email-error">Вкажіть адресу у форматі name@example.com.</p>
+            </div>
+            <div class="form-group">
+              <label for="reg-password">Пароль <span class="star" aria-hidden="true">*</span></label>
+              <input type="password" id="reg-password" name="password" autocomplete="new-password" placeholder="Щонайменше 8 символів" required minlength="8" maxlength="64" aria-describedby="reg-password-error">
+              <p class="error-text" id="reg-password-error">Пароль має містити щонайменше 8 символів.</p>
+            </div>
+          <button class="btn" type="submit">Створити акаунт</button>
+        </form>
+        <p class="login-switch">Вже маєте акаунт? <a href="#login">Увійти</a></p>
+      </section>
+
+      <section class="login-box box account" id="account" aria-labelledby="account-title" hidden>
+        <h1 id="account-title">Ваш акаунт</h1>
+        <p>Вітаємо, <strong id="account-name"></strong>!</p>
+        <dl class="info-list">
+          <div><dt>Пошта</dt><dd id="account-email"></dd></div>
+          <div><dt>Зареєстровано</dt><dd id="account-date"></dd></div>
+          <div><dt>Підписка</dt><dd id="account-plan"></dd></div>
+        </dl>
+        <h2 class="account-subtitle">Вподобані рецепти</h2>
+        <ul class="line-list" id="account-likes"></ul>
+        <div class="account-buttons">
+          <button class="btn" type="button" id="pro-toggle">Підключити PRO</button>
+          <a class="btn btn-outline" href="admin.html" id="admin-link" hidden>Адмін-панель</a>
+          <button class="btn btn-outline" type="button" id="logout">Вийти</button>
+        </div>
+        <p class="form-note" id="pro-note">Оплата не потрібна: це навчальний проєкт, PRO вмикається одразу.</p>
+
+        <section class="publish" aria-labelledby="publish-title">
+          <h2 class="account-subtitle" id="publish-title">Опублікувати рецепт</h2>
+          <p class="form-note" id="publish-locked">Публікувати власні рецепти можуть користувачі з підпискою PRO. Підключіть її кнопкою вище.</p>
+          <form action="#" method="post" class="form publish-form" id="publish-form" novalidate hidden>
+            <div class="form-group">
+              <label for="pub-title">Назва страви <span class="star" aria-hidden="true">*</span></label>
+              <input type="text" id="pub-title" name="title" placeholder="Наприклад, сирники з родзинками" required minlength="3" maxlength="80" aria-describedby="pub-title-error">
+              <p class="error-text" id="pub-title-error">Вкажіть назву: щонайменше 3 символи.</p>
+            </div>
+            <div class="form-group">
+              <label for="pub-category">Категорія <span class="star" aria-hidden="true">*</span></label>
+              <select id="pub-category" name="category" required aria-describedby="pub-category-error">
+                <option value="">Оберіть категорію</option>
+                <option value="pasta">Паста</option>
+                <option value="soups">Супи</option>
+                <option value="salads">Салати</option>
+                <option value="desserts">Десерти</option>
+              </select>
+              <p class="error-text" id="pub-category-error">Оберіть категорію.</p>
+            </div>
+            <div class="form-row">
+            <div class="form-group">
+              <label for="pub-time">Час, хв <span class="star" aria-hidden="true">*</span></label>
+              <input type="number" id="pub-time" name="time" min="1" max="600" placeholder="30" required aria-describedby="pub-time-error">
+              <p class="error-text" id="pub-time-error">Від 1 до 600 хвилин.</p>
+            </div>
+            <div class="form-group">
+              <label for="pub-portions">Порції <span class="star" aria-hidden="true">*</span></label>
+              <input type="number" id="pub-portions" name="portions" min="1" max="20" placeholder="4" required aria-describedby="pub-portions-error">
+              <p class="error-text" id="pub-portions-error">Від 1 до 20 порцій.</p>
+            </div>
+            <div class="form-group">
+              <label for="pub-kcal">Ккал на порцію <span class="star" aria-hidden="true">*</span></label>
+              <input type="number" id="pub-kcal" name="kcal" min="0" max="3000" placeholder="350" required aria-describedby="pub-kcal-error">
+              <p class="error-text" id="pub-kcal-error">Від 0 до 3000 ккал.</p>
+            </div>
+            </div>
+            <div class="form-group">
+              <label for="pub-desc">Короткий опис <span class="star" aria-hidden="true">*</span></label>
+              <textarea id="pub-desc" name="description" placeholder="Одне-два речення про страву" rows="3" required minlength="10" maxlength="300" aria-describedby="pub-desc-error"></textarea>
+              <p class="error-text" id="pub-desc-error">Опишіть страву: щонайменше 10 символів.</p>
+            </div>
+            <div class="form-group">
+              <label for="pub-ingredients">Інгредієнти (кожен з нового рядка) <span class="star" aria-hidden="true">*</span></label>
+              <textarea id="pub-ingredients" name="ingredients" placeholder="Сир кисломолочний - 500 г
+Яйце - 1 шт." rows="5" required aria-describedby="pub-ingredients-error"></textarea>
+              <p class="error-text" id="pub-ingredients-error">Додайте щонайменше 2 інгредієнти, кожен з нового рядка.</p>
+            </div>
+            <div class="form-group">
+              <label for="pub-steps">Кроки приготування (кожен з нового рядка) <span class="star" aria-hidden="true">*</span></label>
+              <textarea id="pub-steps" name="steps" placeholder="Змішайте сир, яйце та борошно.
+Сформуйте сирники й обсмажте." rows="6" required aria-describedby="pub-steps-error"></textarea>
+              <p class="error-text" id="pub-steps-error">Додайте щонайменше 2 кроки, кожен з нового рядка.</p>
+            </div>
+            <div class="form-group">
+              <label for="pub-photo">Фото страви (необов'язково)</label>
+              <input type="file" id="pub-photo" name="photo" accept="image/*" aria-describedby="pub-photo-error">
+              <p class="error-text" id="pub-photo-error">Оберіть файл зображення до 10 МБ.</p>
+            </div>
+            <p class="form-note">Найкраще підходить квадратне фото тарілки зверху. Без фото на картці буде порожня тарілка з першою літерою назви.</p>
+            <button class="btn" type="submit">Опублікувати рецепт</button>
+          </form>
+        </section>
+
+        <section aria-labelledby="my-recipes-title">
+          <h2 class="account-subtitle" id="my-recipes-title">Мої рецепти</h2>
+          <ul class="line-list my-recipes" id="my-recipes"></ul>
+        </section>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <a class="logo" href="index.html">KitchenNotes</a>
+        <p>Перевірені домашні рецепти з покроковими інструкціями.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Сторінки</h2>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="recipe-item.html">Рецепт тижня</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cats">
+        <h2 id="footer-cats">Категорії</h2>
+        <ul>
+            <li><a href="catalog.html#pasta">Паста</a></li>
+            <li><a href="catalog.html#soups">Супи</a></li>
+            <li><a href="catalog.html#salads">Салати</a></li>
+            <li><a href="catalog.html#desserts">Десерти</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакти</h2>
+        <address>
+          <a href="mailto:hello@kitchennotes.example">hello@kitchennotes.example</a><br>
+          Київ, Пн-Пт 9:00-18:00
+        </address>
+      </div>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; 2026 KitchenNotes, Бригада 24. <span class="date" id="footer-date"></span></p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>

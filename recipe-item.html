@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Покроковий рецепт пасти карбонара з панчетою, яйцем і пармезаном: 25 хвилин, 4 порції.">
+  <title>Карбонара по-домашньому - KitchenNotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-recipe">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">KitchenNotes</a>
+      <input class="menu-checkbox" type="checkbox" id="nav-toggle" aria-controls="site-menu">
+      <label class="menu-btn" for="nav-toggle">
+        <span class="menu-icon"></span>
+        <span class="hidden-text">Меню</span>
+      </label>
+      <div class="menu" id="site-menu">
+        <nav class="nav" aria-label="Головне меню">
+          <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="recipe-item.html" aria-current="page">Рецепт тижня</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-small" href="login.html" id="account-link">Увійти</a>
+      </div>
+      <button class="theme-btn" type="button" id="theme-toggle" aria-pressed="false" aria-label="Темна тема" title="Змінити тему">
+        <svg class="icon icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <svg class="icon icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <article class="container recipe">
+      <header class="recipe-top">
+        <div class="recipe-info">
+          <a class="back-link" href="catalog.html"><svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>До каталогу</a>
+          <h1>Карбонара <span class="nowrap">по-домашньому</span></h1>
+          <p class="recipe-desc">Класична римська паста з яєчним соусом, хрусткою панчетою та тертим пармезаном. Без вершків: лише яйця, сир і трохи води від пасти.</p>
+          <dl class="recipe-facts">
+            <div><dt>Час</dt><dd>25 хв</dd></div>
+            <div><dt>Порції</dt><dd>4</dd></div>
+            <div><dt>Калорійність</dt><dd>520 ккал</dd></div>
+            <div><dt>Складність</dt><dd>Легка</dd></div>
+          </dl>
+          <div class="card-bottom">
+            <p class="card-author">Автор: Олена Коваль</p>
+            <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 24" data-recipe="carbonara" data-title="Карбонара по-домашньому" data-likes="24"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>24</span></button>
+          </div>
+        </div>
+        <img class="recipe-img plate" src="images/carbonara.webp" alt="Тарілка спагеті карбонара з панчетою та пармезаном, вигляд зверху" width="640" height="640" fetchpriority="high">
+      </header>
+
+      <div class="recipe-content">
+        <aside class="ingredients" aria-labelledby="ingredients-title">
+          <h2 id="ingredients-title">Інгредієнти</h2>
+          <p class="ingredients-note">На 4 порції</p>
+          <ul>
+            <li><span>Спагеті</span> <span>400 г</span></li>
+            <li><span>Панчета або гуанчале</span> <span>150 г</span></li>
+            <li><span>Жовтки</span> <span>4 шт.</span></li>
+            <li><span>Яйце</span> <span>1 шт.</span></li>
+            <li><span>Пармезан або пекоріно</span> <span>80 г</span></li>
+            <li><span>Чорний перець</span> <span>за смаком</span></li>
+            <li><span>Сіль</span> <span>для води</span></li>
+          </ul>
+          <div class="timer" id="timer">
+            <h3>Таймер</h3>
+            <p class="timer-hint">Спагеті варяться 9 хвилин, панчета смажиться 6-8.</p>
+            <div class="timer-row">
+              <label for="timer-minutes">Хвилин</label>
+              <input type="number" id="timer-minutes" name="minutes" min="1" max="120" value="9">
+            </div>
+            <p class="timer-time" id="timer-display" role="timer">09:00</p>
+            <div class="timer-buttons">
+              <button class="btn btn-small" type="button" id="timer-start">Старт</button>
+              <button class="btn btn-small btn-outline" type="button" id="timer-reset">Скинути</button>
+            </div>
+          </div>
+        </aside>
+
+        <section class="steps" aria-labelledby="steps-title">
+          <h2 id="steps-title">Приготування</h2>
+          <ol>
+            <li>Закип'ятіть у великій каструлі 4 л води, посоліть і варіть спагеті на 1 хвилину менше, ніж вказано на упаковці. Збережіть склянку води від пасти.</li>
+            <li>Наріжте панчету кубиками та обсмажте на сухій сковороді на середньому вогні 6-8 хвилин, поки вона не стане золотистою та хрусткою. Вимкніть вогонь.</li>
+            <li>У мисці збийте віничком жовтки, ціле яйце, пармезан і щедро змелений чорний перець до однорідної кремової маси.</li>
+            <li>Викладіть гарячу пасту на сковороду з панчетою, перемішайте та зніміть із вогню: соус не повинен кипіти.</li>
+            <li>Влийте яєчну суміш і швидко перемішуйте, поступово додаючи по ложці води від пасти, доки соус не стане шовковистим і не вкриє кожну макаронину.</li>
+            <li>Подавайте одразу, посипавши пармезаном і свіжомеленим перцем.</li>
+          </ol>
+        </section>
+      </div>
+
+      <section class="nutrition" aria-labelledby="nutrition-title">
+        <h2 id="nutrition-title">Харчова цінність</h2>
+        <table>
+          <caption>На 1 порцію</caption>
+          <thead>
+            <tr><th scope="col">Показник</th><th scope="col">Значення</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Калорійність</th><td>520 ккал</td></tr>
+            <tr><th scope="row">Білки</th><td>24 г</td></tr>
+            <tr><th scope="row">Жири</th><td>26 г</td></tr>
+            <tr><th scope="row">Вуглеводи</th><td>49 г</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <p class="recipe-back"><a class="btn btn-outline" href="catalog.html">Повернутися до каталогу</a></p>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <a class="logo" href="index.html">KitchenNotes</a>
+        <p>Перевірені домашні рецепти з покроковими інструкціями.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Сторінки</h2>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="recipe-item.html">Рецепт тижня</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cats">
+        <h2 id="footer-cats">Категорії</h2>
+        <ul>
+            <li><a href="catalog.html#pasta">Паста</a></li>
+            <li><a href="catalog.html#soups">Супи</a></li>
+            <li><a href="catalog.html#salads">Салати</a></li>
+            <li><a href="catalog.html#desserts">Десерти</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакти</h2>
+        <address>
+          <a href="mailto:hello@kitchennotes.example">hello@kitchennotes.example</a><br>
+          Київ, Пн-Пт 9:00-18:00
+        </address>
+      </div>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; 2026 KitchenNotes, Бригада 24. <span class="date" id="footer-date"></span></p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>

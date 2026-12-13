@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KitchenNotes - навчальний вебпроєкт: мета, етапи розробки, технології та структура рецепта.">
+  <title>Про проєкт - KitchenNotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-about">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">KitchenNotes</a>
+      <input class="menu-checkbox" type="checkbox" id="nav-toggle" aria-controls="site-menu">
+      <label class="menu-btn" for="nav-toggle">
+        <span class="menu-icon"></span>
+        <span class="hidden-text">Меню</span>
+      </label>
+      <div class="menu" id="site-menu">
+        <nav class="nav" aria-label="Головне меню">
+          <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="recipe-item.html">Рецепт тижня</a></li>
+          <li><a href="about.html" aria-current="page">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-small" href="login.html" id="account-link">Увійти</a>
+      </div>
+      <button class="theme-btn" type="button" id="theme-toggle" aria-pressed="false" aria-label="Темна тема" title="Змінити тему">
+        <svg class="icon icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <svg class="icon icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container about">
+      <section class="about-top" aria-labelledby="about-title">
+        <h1 id="about-title">Про проєкт</h1>
+        <p class="about-desc">KitchenNotes - навчальний вебпроєкт бригади 24 з курсу «Веб-розробка»: багатосторінковий каталог домашніх рецептів.</p>
+        <p>Для кожної страви вказано інгредієнти з кількістю, час приготування, кількість порцій, калорійність і покрокову інструкцію. Рецепти поділено на категорії, а сайт однаково зручно використовувати на телефоні, планшеті й комп'ютері.</p>
+      </section>
+
+      <section class="two-cols about-block" aria-labelledby="goal-title">
+        <h2 id="goal-title">Мета проєкту</h2>
+        <div>
+          <p>Показати, як без фреймворків, лише на HTML, CSS і JavaScript, зробити зручний сайт із рецептами: зрозуміла навігація, адаптивна верстка, доступність для користувачів клавіатури та програм читання з екрана.</p>
+          <p>Рецепти на сайті подано без реклами й довгих вступів: користувач одразу бачить, що потрібно купити і скільки часу займе приготування.</p>
+        </div>
+      </section>
+
+      <section class="two-cols about-block" aria-labelledby="stages-title">
+        <h2 id="stages-title">Етапи розробки</h2>
+        <ol class="num-list">
+          <li>Планування: цільова аудиторія, брендбук, карта сайту, функціональні вимоги та MVP.</li>
+          <li>Структура проєкту й семантична HTML-розмітка шести сторінок.</li>
+          <li>Оформлення CSS: брендбук, адаптивність, Grid і Flexbox, бургер-меню.</li>
+          <li>JavaScript: робота з DOM, події, перевірка форм, локальне сховище.</li>
+        </ol>
+      </section>
+
+      <section class="two-cols about-block" aria-labelledby="tech-title">
+        <h2 id="tech-title">Технології</h2>
+        <div>
+          <ul class="line-list">
+            <li>HTML5: семантичні елементи, форми, таблиці</li>
+            <li>CSS3: змінні, Grid, Flexbox, медіазапити</li>
+            <li>JavaScript (ES6): DOM, події, localStorage</li>
+            <li>Шрифти Playfair Display та Inter з Google Fonts</li>
+            <li>Зображення у форматі WebP</li>
+          </ul>
+          <button class="btn btn-outline more-btn" type="button" id="show-more" aria-expanded="false" aria-controls="tech-details">Показати більше</button>
+          <div class="more-text" id="tech-details" hidden>
+            <h3>Як працює сайт у браузері</h3>
+            <p>Сервера в проєкті немає, тому дані користувача зберігаються в localStorage браузера:</p>
+            <ul>
+              <li><code>kn-users</code> - зареєстровані акаунти (ім'я, пошта, роль, хеш пароля, статус PRO, вподобані рецепти);</li>
+              <li><code>kn-session</code> - пошта користувача, який увійшов (або sessionStorage, якщо не позначено «Запам'ятати мене»);</li>
+              <li><code>kn-theme</code> - обрана тема (світла або темна);</li>
+              <li><code>kn-recipes</code> - рецепти, які опублікували користувачі з підпискою PRO.</li>
+            </ul>
+            <p>Акаунт адміністратора (логін Admin) створюється автоматично під час першого відкриття сайту. Адміністратор бачить усіх користувачів і рецепти спільноти, може вмикати PRO, приховувати та видаляти рецепти.</p>
+            <p>Пароль не зберігається у відкритому вигляді: перед записом він перетворюється на хеш SHA-256. На справжньому сайті реєстрацію й вхід має обробляти сервер.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="two-cols about-block" aria-labelledby="recipe-structure-title">
+        <h2 id="recipe-structure-title">Що містить рецепт</h2>
+        <dl class="about-list">
+          <div><dt>Опис</dt><dd>назва, категорія, автор і короткий опис страви</dd></div>
+          <div><dt>Параметри</dt><dd>час, кількість порцій, калорійність, складність</dd></div>
+          <div><dt>Інгредієнти</dt><dd>список продуктів із кількістю на вказану кількість порцій</dd></div>
+          <div><dt>Приготування</dt><dd>нумеровані кроки з часом і температурою</dd></div>
+          <div><dt>Харчова цінність</dt><dd>калорії, білки, жири та вуглеводи на одну порцію</dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <a class="logo" href="index.html">KitchenNotes</a>
+        <p>Перевірені домашні рецепти з покроковими інструкціями.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Сторінки</h2>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="recipe-item.html">Рецепт тижня</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cats">
+        <h2 id="footer-cats">Категорії</h2>
+        <ul>
+            <li><a href="catalog.html#pasta">Паста</a></li>
+            <li><a href="catalog.html#soups">Супи</a></li>
+            <li><a href="catalog.html#salads">Салати</a></li>
+            <li><a href="catalog.html#desserts">Десерти</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакти</h2>
+        <address>
+          <a href="mailto:hello@kitchennotes.example">hello@kitchennotes.example</a><br>
+          Київ, Пн-Пт 9:00-18:00
+        </address>
+      </div>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; 2026 KitchenNotes, Бригада 24. <span class="date" id="footer-date"></span></p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>

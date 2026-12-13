@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог рецептів KitchenNotes: паста, супи, салати та десерти.">
+  <title>Каталог рецептів - KitchenNotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-catalog">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">KitchenNotes</a>
+      <input class="menu-checkbox" type="checkbox" id="nav-toggle" aria-controls="site-menu">
+      <label class="menu-btn" for="nav-toggle">
+        <span class="menu-icon"></span>
+        <span class="hidden-text">Меню</span>
+      </label>
+      <div class="menu" id="site-menu">
+        <nav class="nav" aria-label="Головне меню">
+          <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="recipe-item.html">Рецепт тижня</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-small" href="login.html" id="account-link">Увійти</a>
+      </div>
+      <button class="theme-btn" type="button" id="theme-toggle" aria-pressed="false" aria-label="Темна тема" title="Змінити тему">
+        <svg class="icon icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <svg class="icon icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container page-top">
+      <h1>Каталог рецептів</h1>
+      <p>Усі рецепти KitchenNotes, від буденних страв до десертів. Рецепти з міткою PRO доступні за підпискою.</p>
+      <form class="search-form" id="catalog-search" role="search">
+        <div class="form-group">
+          <label for="search-input">Пошук за назвою</label>
+          <input type="search" id="search-input" name="q" placeholder="Наприклад, суп" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label for="filter-category">Категорія</label>
+          <select id="filter-category" name="category">
+            <option value="all">Усі категорії</option>
+            <option value="pasta">Паста</option>
+            <option value="soups">Супи</option>
+            <option value="salads">Салати</option>
+            <option value="desserts">Десерти</option>
+          </select>
+        </div>
+      </form>
+      <p class="no-results" id="catalog-empty" role="status"></p>
+      <nav class="category-links" aria-label="Категорії каталогу">
+        <ul>
+          <li><a href="#pasta">Паста <span data-category="pasta" data-count="2">2</span></a></li>
+          <li><a href="#soups">Супи <span data-category="soups" data-count="2">2</span></a></li>
+          <li><a href="#salads">Салати <span data-category="salads" data-count="1">1</span></a></li>
+          <li><a href="#desserts">Десерти <span data-category="desserts" data-count="1">1</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container catalog">
+      <section class="category category-wide" id="pasta" aria-labelledby="pasta-title">
+        <h2 id="pasta-title">Паста</h2>
+        <div class="cards">
+        <article class="card" data-id="carbonara" data-title="Карбонара по-домашньому" data-category="pasta">
+          <img class="card-img plate" src="images/carbonara.webp" alt="Тарілка спагеті карбонара з панчетою та пармезаном, вигляд зверху" width="400" height="400" loading="lazy">
+          <div class="card-content">
+            <h3 class="card-title"><a href="recipe-item.html">Карбонара <span class="nowrap">по-домашньому</span></a></h3>
+            <p class="card-info">25 хв · 4 порції · 520 ккал</p>
+            <p class="card-text">Римська паста з яєчним соусом, хрусткою панчетою та пармезаном. Без вершків.</p>
+            <div class="card-bottom">
+              <p class="card-author">Автор: Олена Коваль</p>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 24" data-recipe="carbonara" data-title="Карбонара по-домашньому" data-likes="24"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>24</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="bolognese" data-title="Паста болоньєзе" data-category="pasta">
+          <img class="card-img plate" src="images/bolognese.webp" alt="Тальятеле болоньєзе з м'ясним соусом і тертим пармезаном, вигляд зверху" width="400" height="400" loading="lazy">
+          <div class="card-content">
+            <h3 class="card-title"><a href="recipe-item.html">Паста болоньєзе</a> <span class="pro-label">PRO</span></h3>
+            <p class="card-info">1 год 30 хв · 6 порцій · 610 ккал</p>
+            <p class="card-text">Тальятеле з соусом із яловичини та томатів, що повільно томиться півтори години.</p>
+            <div class="card-bottom">
+              <p class="card-author">Автор: Ігор Бондаренко</p>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 42" data-recipe="bolognese" data-title="Паста болоньєзе" data-likes="42"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>42</span></button>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="category category-wide" id="soups" aria-labelledby="soups-title">
+        <h2 id="soups-title">Супи</h2>
+        <div class="cards">
+        <article class="card" data-id="tomato-soup" data-title="Томатний суп із базиліком" data-category="soups">
+          <img class="card-img plate" src="images/tomato-soup.webp" alt="Миска томатного супу-пюре з вершками та листям базиліку, вигляд зверху" width="400" height="400" loading="lazy">
+          <div class="card-content">
+            <h3 class="card-title"><a href="recipe-item.html">Томатний суп із базиліком</a></h3>
+            <p class="card-info">40 хв · 6 порцій · 210 ккал</p>
+            <p class="card-text">Суп-пюре з печених томатів і вершків, зі свіжим базиліком та грінками.</p>
+            <div class="card-bottom">
+              <p class="card-author">Автор: Андрій Мельник</p>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 18" data-recipe="tomato-soup" data-title="Томатний суп із базиліком" data-likes="18"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>18</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="pumpkin-soup" data-title="Крем-суп із гарбуза" data-category="soups">
+          <img class="card-img plate" src="images/pumpkin-soup.webp" alt="Миска гарбузового крем-супу з вершками та насінням, вигляд зверху" width="400" height="400" loading="lazy">
+          <div class="card-content">
+            <h3 class="card-title"><a href="recipe-item.html">Крем-суп із гарбуза</a></h3>
+            <p class="card-info">45 хв · 4 порції · 180 ккал</p>
+            <p class="card-text">Запечений гарбуз, імбир і вершки, зверху - підсмажене гарбузове насіння.</p>
+            <div class="card-bottom">
+              <p class="card-author">Автор: Софія Лисенко</p>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 15" data-recipe="pumpkin-soup" data-title="Крем-суп із гарбуза" data-likes="15"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>15</span></button>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="category" id="salads" aria-labelledby="salads-title">
+        <h2 id="salads-title">Салати</h2>
+        <div class="cards">
+        <article class="card" data-id="greek-salad" data-title="Грецький салат" data-category="salads">
+          <img class="card-img plate" src="images/greek-salad.webp" alt="Грецький салат із томатами, огірком, маслинами та фетою, вигляд зверху" width="400" height="400" loading="lazy">
+          <div class="card-content">
+            <h3 class="card-title"><a href="recipe-item.html">Грецький салат</a></h3>
+            <p class="card-info">15 хв · 4 порції · 190 ккал</p>
+            <p class="card-text">Томати, огірок, червона цибуля, маслини та фета з орегано й оливковою олією.</p>
+            <div class="card-bottom">
+              <p class="card-author">Автор: Тарас Гнатюк</p>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 12" data-recipe="greek-salad" data-title="Грецький салат" data-likes="12"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>12</span></button>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="category" id="desserts" aria-labelledby="desserts-title">
+        <h2 id="desserts-title">Десерти</h2>
+        <div class="cards">
+        <article class="card" data-id="fondant" data-title="Шоколадний фондан" data-category="desserts">
+          <img class="card-img plate" src="images/fondant.webp" alt="Шоколадний фондан із рідкою серединою, морозивом і малиною, вигляд зверху" width="400" height="400" loading="lazy">
+          <div class="card-content">
+            <h3 class="card-title"><a href="recipe-item.html">Шоколадний фондан</a> <span class="pro-label">PRO</span></h3>
+            <p class="card-info">20 хв · 2 порції · 480 ккал</p>
+            <p class="card-text">Шоколадний кекс із рідкою серединою, ванільним морозивом і малиною.</p>
+            <div class="card-bottom">
+              <p class="card-author">Автор: Марія Шевченко</p>
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="Подобається, 31" data-recipe="fondant" data-title="Шоколадний фондан" data-likes="31"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3 4.6 13a4.7 4.7 0 0 1 6.6-6.7l.8.8.8-.8A4.7 4.7 0 0 1 19.4 13Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>31</span></button>
+            </div>
+          </div>
+        </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <a class="logo" href="index.html">KitchenNotes</a>
+        <p>Перевірені домашні рецепти з покроковими інструкціями.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Сторінки</h2>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="recipe-item.html">Рецепт тижня</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cats">
+        <h2 id="footer-cats">Категорії</h2>
+        <ul>
+            <li><a href="catalog.html#pasta">Паста</a></li>
+            <li><a href="catalog.html#soups">Супи</a></li>
+            <li><a href="catalog.html#salads">Салати</a></li>
+            <li><a href="catalog.html#desserts">Десерти</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакти</h2>
+        <address>
+          <a href="mailto:hello@kitchennotes.example">hello@kitchennotes.example</a><br>
+          Київ, Пн-Пт 9:00-18:00
+        </address>
+      </div>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; 2026 KitchenNotes, Бригада 24. <span class="date" id="footer-date"></span></p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>

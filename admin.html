@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Адмін-панель KitchenNotes: користувачі, підписки та рецепти спільноти.">
+  <title>Адмін-панель - KitchenNotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-admin">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">KitchenNotes</a>
+      <input class="menu-checkbox" type="checkbox" id="nav-toggle" aria-controls="site-menu">
+      <label class="menu-btn" for="nav-toggle">
+        <span class="menu-icon"></span>
+        <span class="hidden-text">Меню</span>
+      </label>
+      <div class="menu" id="site-menu">
+        <nav class="nav" aria-label="Головне меню">
+          <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="recipe-item.html">Рецепт тижня</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-small" href="login.html" id="account-link">Увійти</a>
+      </div>
+      <button class="theme-btn" type="button" id="theme-toggle" aria-pressed="false" aria-label="Темна тема" title="Змінити тему">
+        <svg class="icon icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+        <svg class="icon icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container admin">
+      <div class="page-top">
+        <h1>Адмін-панель</h1>
+        <p>Керування користувачами та рецептами, які публікують користувачі з підпискою PRO.</p>
+      </div>
+
+      <div class="box admin-denied" id="admin-denied" hidden>
+        <h2>Доступ лише для адміністратора</h2>
+        <p>Увійдіть під акаунтом адміністратора, щоб відкрити цю сторінку.</p>
+        <a class="btn" href="login.html">Увійти</a>
+      </div>
+
+      <div id="admin-panel" hidden>
+        <dl class="admin-stats">
+          <div><dt>Користувачів</dt><dd id="stat-users">0</dd></div>
+          <div><dt>З підпискою PRO</dt><dd id="stat-pro">0</dd></div>
+          <div><dt>Рецептів спільноти</dt><dd id="stat-recipes">0</dd></div>
+          <div><dt>Вподобань</dt><dd id="stat-likes">0</dd></div>
+        </dl>
+
+        <section class="admin-block" aria-labelledby="users-title">
+          <h2 id="users-title">Користувачі</h2>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <caption>Зареєстровані акаунти</caption>
+              <thead>
+                <tr><th scope="col">Ім'я</th><th scope="col">Пошта</th><th scope="col">Зареєстровано</th><th scope="col">Підписка</th><th scope="col">Рецептів</th><th scope="col">Дії</th></tr>
+              </thead>
+              <tbody id="users-table"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-block" aria-labelledby="recipes-title">
+          <h2 id="recipes-title">Рецепти спільноти</h2>
+          <div class="table-wrap">
+            <table class="admin-table">
+              <caption>Рецепти, опубліковані користувачами</caption>
+              <thead>
+                <tr><th scope="col">Назва</th><th scope="col">Категорія</th><th scope="col">Автор</th><th scope="col">Дата</th><th scope="col">Статус</th><th scope="col">Дії</th></tr>
+              </thead>
+              <tbody id="recipes-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <a class="logo" href="index.html">KitchenNotes</a>
+        <p>Перевірені домашні рецепти з покроковими інструкціями.</p>
+      </div>
+      <nav class="footer-col" aria-labelledby="footer-pages">
+        <h2 id="footer-pages">Сторінки</h2>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="recipe-item.html">Рецепт тижня</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-labelledby="footer-cats">
+        <h2 id="footer-cats">Категорії</h2>
+        <ul>
+            <li><a href="catalog.html#pasta">Паста</a></li>
+            <li><a href="catalog.html#soups">Супи</a></li>
+            <li><a href="catalog.html#salads">Салати</a></li>
+            <li><a href="catalog.html#desserts">Десерти</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Контакти</h2>
+        <address>
+          <a href="mailto:hello@kitchennotes.example">hello@kitchennotes.example</a><br>
+          Київ, Пн-Пт 9:00-18:00
+        </address>
+      </div>
+    </div>
+    <div class="container">
+      <p class="copyright">&copy; 2026 KitchenNotes, Бригада 24. <span class="date" id="footer-date"></span></p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>
